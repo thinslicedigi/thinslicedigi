@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +10,8 @@
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
@@ -42,9 +44,12 @@
             body * {
                 visibility: hidden;
             }
-            #printable-checklist, #printable-checklist * {
+
+            #printable-checklist,
+            #printable-checklist * {
                 visibility: visible;
             }
+
             #printable-checklist {
                 position: absolute;
                 left: 0;
@@ -54,12 +59,14 @@
                 color: black !important;
                 padding: 20px !important;
             }
+
             .no-print {
                 display: none !important;
             }
         }
     </style>
 </head>
+
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-600 selection:text-white">
 
     <!-- DİKKAT DAĞITICI MENÜ OLMAYAN FUNNEL HEADER -->
@@ -67,31 +74,38 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
             <!-- Kurumsal Marka / Thin Slice Geometrik Logo -->
             <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-navy-800 border border-amber-500/40 flex items-center justify-center shadow-md shrink-0">
+                <div
+                    class="w-10 h-10 rounded-xl bg-navy-800 border border-amber-500/40 flex items-center justify-center shadow-md shrink-0">
                     <!-- Minimalist İnce Dilim (Thin Slices) SVG İkonu -->
                     <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 3L3 7.5L12 12L21 7.5L12 3Z" fill="#D97706"/>
-                        <path d="M3 12L12 16.5L21 12" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M3 16.5L12 21L21 16.5" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M12 3L3 7.5L12 12L21 7.5L12 3Z" fill="#D97706" />
+                        <path d="M3 12L12 16.5L21 12" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M3 16.5L12 21L21 16.5" stroke="#10B981" stroke-width="2.2" stroke-linecap="round"
+                            stroke-linejoin="round" />
                     </svg>
                 </div>
                 <div>
                     <div class="flex items-center gap-2">
-                        <span class="text-white font-extrabold text-lg tracking-tight leading-none">THIN SLICE <span class="text-amber-500">DIGI</span></span>
+                        <span class="text-white font-extrabold text-lg tracking-tight leading-none">THIN SLICE <span
+                                class="text-amber-500">DIGI</span></span>
                     </div>
-                    <span class="block text-slate-400 text-[11px] sm:text-xs font-medium tracking-wide mt-1">Bağımsız Yazılım Denetimi, Sistem Mimarisi & Fractional CTO</span>
+                    <span class="block text-slate-400 text-[11px] sm:text-xs font-medium tracking-wide mt-1">Bağımsız
+                        Yazılım Denetimi, Sistem Mimarisi & Fractional CTO</span>
                 </div>
             </div>
 
             <div class="flex items-center gap-3">
                 <!-- Masaüstü Otorite Rozeti -->
-                <span class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800/90 border border-slate-700 text-xs font-semibold text-emerald-400">
+                <span
+                    class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800/90 border border-slate-700 text-xs font-semibold text-emerald-400">
                     <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
                     <span>29 Yıllık Mühendislik Otoritesi • %100 Tedarikçi Bağımsız</span>
                 </span>
 
                 <!-- Tek Odaklı Sağ CTA Butonu -->
-                <a href="#teshis-hunisi" class="inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-3 rounded-xl transition-all shadow-lg shadow-amber-600/20 hover:scale-[1.02] active:scale-[0.98] shrink-0">
+                <a href="#teshis-hunisi"
+                    class="inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-3 rounded-xl transition-all shadow-lg shadow-amber-600/20 hover:scale-[1.02] active:scale-[0.98] shrink-0">
                     <i data-lucide="calendar-check" class="w-4 h-4"></i>
                     <span>Ücretsiz Ön Değerlendirme</span>
                 </a>
@@ -102,34 +116,46 @@
     <!-- BÖLÜM 1: HERO (GÜÇLÜ VAAT VE ÇİFT AKSİYON) -->
     <section class="relative bg-navy-900 text-white overflow-hidden py-16 sm:py-24 lg:py-28 border-b border-slate-800">
         <!-- Arka Plan Mimari Izgara Deseni -->
-        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#D97706 1px, transparent 1px); background-size: 28px 28px;"></div>
-        <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-600/15 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-navy-800/40 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute inset-0 opacity-10 pointer-events-none"
+            style="background-image: radial-gradient(#D97706 1px, transparent 1px); background-size: 28px 28px;"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-600/15 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-navy-800/40 rounded-full blur-3xl pointer-events-none">
+        </div>
 
         <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <!-- Üst Güven Rozeti -->
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-navy-800/80 border border-amber-500/30 text-amber-400 text-xs sm:text-sm font-semibold mb-8 shadow-sm">
+            <div
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-navy-800/80 border border-amber-500/30 text-amber-400 text-xs sm:text-sm font-semibold mb-8 shadow-sm">
                 <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
                 <span>Thin Slice Digi • %100 Tedarikçi Bağımsız Teknoloji Denetimi</span>
             </div>
 
             <!-- Ana Başlık (H1) -->
             <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white mb-6">
-                ERP veya Özel Yazılım Projelerinde <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-600">Bütçenizin 2–3 Katını Harcamadan Önce</span> Masaya Bağımsız Mühendislik Gözü Koyun
+                ERP veya Özel Yazılım Projelerinde <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-600">Bütçenizin 2–3
+                    Katını Harcamadan Önce</span> Masaya Bağımsız Mühendislik Gözü Koyun
             </h1>
 
             <!-- Alt Başlık -->
-            <p class="max-w-3xl mx-auto text-base sm:text-lg lg:text-xl text-slate-300 leading-relaxed mb-10 font-normal">
-                <strong class="text-white font-semibold">Thin Slice Digi</strong> olarak hiçbir yazılım firmasının bayisi olmadan, KOBİ'lerin yazılım tekliflerini ve mimarilerini denetliyor; 1 yıl süren hantal projeler yerine <strong class="text-amber-400 font-semibold">30–90 günde nakit ve hız kazandıran modüler "İnce Dilim" (Thin Slice) sistemler</strong> kurguluyoruz.
+            <p
+                class="max-w-3xl mx-auto text-base sm:text-lg lg:text-xl text-slate-300 leading-relaxed mb-10 font-normal">
+                <strong class="text-white font-semibold">Thin Slice Digi</strong> olarak hiçbir yazılım firmasının
+                bayisi olmadan, KOBİ'lerin yazılım tekliflerini ve mimarilerini denetliyor; 1 yıl süren hantal projeler
+                yerine <strong class="text-amber-400 font-semibold">30–90 günde nakit ve hız kazandıran modüler "İnce
+                    Dilim" (Thin Slice) sistemler</strong> kurguluyoruz.
             </p>
 
             <!-- Çift CTA Buton Grubu -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
-                <a href="#teshis-hunisi" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-amber-600 hover:bg-amber-500 text-white font-bold text-base px-8 py-4 rounded-xl transition-all shadow-xl shadow-amber-600/25 hover:-translate-y-0.5">
+                <a href="#teshis-hunisi"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-amber-600 hover:bg-amber-500 text-white font-bold text-base px-8 py-4 rounded-xl transition-all shadow-xl shadow-amber-600/25 hover:-translate-y-0.5">
                     <span>30 Dakikalık Ücretsiz Mimari Ön Değerlendirme Al</span>
                     <i data-lucide="arrow-right" class="w-5 h-5"></i>
                 </a>
-                <button onclick="openLeadModal()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-navy-800/90 hover:bg-navy-700 text-slate-100 border border-slate-600 hover:border-amber-500/50 font-semibold text-base px-7 py-4 rounded-xl transition-all">
+                <button onclick="openLeadModal()"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-navy-800/90 hover:bg-navy-700 text-slate-100 border border-slate-600 hover:border-amber-500/50 font-semibold text-base px-7 py-4 rounded-xl transition-all">
                     <i data-lucide="file-check-2" class="w-5 h-5 text-amber-400"></i>
                     <span>Ücretsiz Rehber: Sözleşme Öncesi 7 Kritik Kontrol</span>
                 </button>
@@ -143,11 +169,13 @@
                 </div>
                 <div class="p-4 rounded-2xl bg-navy-800/30 border border-slate-800">
                     <div class="text-2xl sm:text-3xl font-extrabold text-white">Min. %20</div>
-                    <div class="text-xs sm:text-sm text-slate-400 mt-1">Teklif & Lisans Maliyetlerinde Ortalama Tasarruf</div>
+                    <div class="text-xs sm:text-sm text-slate-400 mt-1">Teklif & Lisans Maliyetlerinde Ortalama Tasarruf
+                    </div>
                 </div>
                 <div class="p-4 rounded-2xl bg-navy-800/30 border border-slate-800">
                     <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">30–90 Gün</div>
-                    <div class="text-xs sm:text-sm text-slate-400 mt-1">İnce Dilim (Thin Slice) Modüler Canlıya Geçiş</div>
+                    <div class="text-xs sm:text-sm text-slate-400 mt-1">İnce Dilim (Thin Slice) Modüler Canlıya Geçiş
+                    </div>
                 </div>
             </div>
         </div>
@@ -157,57 +185,73 @@
     <section class="py-16 sm:py-24 bg-white">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">KOBİ Yazılım Tuzağı</span>
+                <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">KOBİ Yazılım
+                    Tuzağı</span>
                 <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-900 mt-2 mb-4">
                     KOBİ Yazılım Projelerinin %70'inden Fazlası Neden Bütçe Aşar ve Batar?
                 </h2>
                 <p class="text-slate-600 text-base sm:text-lg">
-                    Sorun teknolojinin kötü olması değil; tedarikçi firma lisans ve adam/gün satmaya odaklanırken patronun masasında bağımsız bir CTO / sistem mimarının olmamasıdır.
+                    Sorun teknolojinin kötü olması değil; tedarikçi firma lisans ve adam/gün satmaya odaklanırken
+                    patronun masasında bağımsız bir CTO / sistem mimarının olmamasıdır.
                 </p>
             </div>
 
             <!-- 3 Büyük Tuzak Kartları -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
                 <!-- Tuzak 1 -->
-                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition-shadow">
+                <div
+                    class="bg-slate-50 border border-slate-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition-shadow">
                     <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center mb-5">
                         <i data-lucide="layers" class="w-6 h-6"></i>
                     </div>
                     <h3 class="text-xl font-bold text-navy-900 mb-3">1. Şişirilmiş Modüller ve Gizli Lisanslar</h3>
                     <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        İlk 2 yıl hiç kullanmayacağınız ileri seviye modüllere peşin lisans ve uyarlama parası ödersiniz. Kullanıcı sayısı arttığında ise döviz endeksli yıllık bakım maliyetleri bütçenizi kilitler.
+                        İlk 2 yıl hiç kullanmayacağınız ileri seviye modüllere peşin lisans ve uyarlama parası
+                        ödersiniz. Kullanıcı sayısı arttığında ise döviz endeksli yıllık bakım maliyetleri bütçenizi
+                        kilitler.
                     </p>
                 </div>
 
                 <!-- Tuzak 2 -->
-                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition-shadow">
+                <div
+                    class="bg-slate-50 border border-slate-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition-shadow">
                     <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-5">
                         <i data-lucide="lock" class="w-6 h-6"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-navy-900 mb-3">2. Veri Esareti (Vendor Lock-In) & Kayıp Migrasyon</h3>
+                    <h3 class="text-xl font-bold text-navy-900 mb-3">2. Veri Esareti (Vendor Lock-In) & Kayıp Migrasyon
+                    </h3>
                     <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        Sözleşmede veri çıkış hakkı ve eski verilerin temizlenip aktarılması (migration) net tanımlanmadığı için firmadan ayrılamazsınız; kendi ticari verinizi kurtarmak için ek yazılım parası ödersiniz.
+                        Sözleşmede veri çıkış hakkı ve eski verilerin temizlenip aktarılması (migration) net
+                        tanımlanmadığı için firmadan ayrılamazsınız; kendi ticari verinizi kurtarmak için ek yazılım
+                        parası ödersiniz.
                     </p>
                 </div>
 
                 <!-- Tuzak 3 -->
-                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition-shadow">
-                    <div class="w-12 h-12 rounded-xl bg-navy-800/10 text-navy-800 flex items-center justify-center mb-5">
+                <div
+                    class="bg-slate-50 border border-slate-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition-shadow">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-navy-800/10 text-navy-800 flex items-center justify-center mb-5">
                         <i data-lucide="hourglass" class="w-6 h-6"></i>
                     </div>
                     <h3 class="text-xl font-bold text-navy-900 mb-3">3. 12 Ay Bitmeyen Hantal Projeler</h3>
                     <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        "Her şeyi tek seferde sıfırdan yapalım" yaklaşımıyla başlanan projelerin %80'i aylar geçmesine rağmen canlıya geçemez; her yeni ihtiyaç için "ek geliştirme faturası" önünüze konur.
+                        "Her şeyi tek seferde sıfırdan yapalım" yaklaşımıyla başlanan projelerin %80'i aylar geçmesine
+                        rağmen canlıya geçemez; her yeni ihtiyaç için "ek geliştirme faturası" önünüze konur.
                     </p>
                 </div>
             </div>
 
             <!-- İnşaat Müteahhidi vs. Yapı Denetim Analojisi Kutusu -->
-            <div class="bg-navy-900 rounded-3xl p-8 sm:p-10 lg:p-12 text-white shadow-xl border border-slate-800 relative overflow-hidden">
-                <div class="absolute right-0 top-0 bottom-0 w-1/3 bg-gradient-to-l from-amber-600/10 to-transparent pointer-events-none"></div>
+            <div
+                class="bg-navy-900 rounded-3xl p-8 sm:p-10 lg:p-12 text-white shadow-xl border border-slate-800 relative overflow-hidden">
+                <div
+                    class="absolute right-0 top-0 bottom-0 w-1/3 bg-gradient-to-l from-amber-600/10 to-transparent pointer-events-none">
+                </div>
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-8">
-                        <div class="inline-flex items-center gap-2 text-amber-400 font-bold text-xs uppercase tracking-wider mb-3">
+                        <div
+                            class="inline-flex items-center gap-2 text-amber-400 font-bold text-xs uppercase tracking-wider mb-3">
                             <i data-lucide="building-2" class="w-4 h-4"></i>
                             <span>Kritik Perspektif: Müteahhit vs. Yapı Denetim</span>
                         </div>
@@ -215,18 +259,27 @@
                             Fabrika İnşaatınızı Denetimsiz Müteahhidin İnsafına Bırakır mısınız?
                         </h3>
                         <p class="text-slate-300 text-base leading-relaxed">
-                            İnşaat müteahhidinin yaptığı "ücretsiz keşif" kendi satacağı demiri ve betonu hesaplamak içindir; binanızın statiğini ve bütçenizi korumak için <strong class="text-white">bağımsız yapı denetim</strong> tutarsınız. Yazılım firması da size kendi lisansını satmak için analiz yapar. <strong class="text-amber-400">Thin Slice Digi</strong> ise sizin tarafınızdaki bağımsız yapı denetim mühendisi olarak tekliflerdeki fazlalıkları budar ve mimariyi güvence altına alır.
+                            İnşaat müteahhidinin yaptığı "ücretsiz keşif" kendi satacağı demiri ve betonu hesaplamak
+                            içindir; binanızın statiğini ve bütçenizi korumak için <strong class="text-white">bağımsız
+                                yapı denetim</strong> tutarsınız. Yazılım firması da size kendi lisansını satmak için
+                            analiz yapar. <strong class="text-amber-400">Thin Slice Digi</strong> ise sizin
+                            tarafınızdaki bağımsız yapı denetim mühendisi olarak tekliflerdeki fazlalıkları budar ve
+                            mimariyi güvence altına alır.
                         </p>
                     </div>
-                    <div class="lg:col-span-4 flex flex-col gap-3 bg-navy-800/70 p-6 rounded-2xl border border-slate-700">
+                    <div
+                        class="lg:col-span-4 flex flex-col gap-3 bg-navy-800/70 p-6 rounded-2xl border border-slate-700">
                         <div class="flex items-start gap-3">
                             <i data-lucide="x-circle" class="w-5 h-5 text-red-400 shrink-0 mt-0.5"></i>
-                            <span class="text-sm text-slate-300"><strong class="text-white">Yazılım Satıcısı:</strong> Ne kadar çok modül ve adam/gün satarsam o kadar kazanırım.</span>
+                            <span class="text-sm text-slate-300"><strong class="text-white">Yazılım Satıcısı:</strong>
+                                Ne kadar çok modül ve adam/gün satarsam o kadar kazanırım.</span>
                         </div>
                         <div class="border-t border-slate-700 my-1"></div>
                         <div class="flex items-start gap-3">
                             <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
-                            <span class="text-sm text-slate-200"><strong class="text-amber-400">Thin Slice Digi:</strong> Gereksiz maliyeti ne kadar budar ve sistemi ne kadar yalın kurarsak o kadar değer üretiriz.</span>
+                            <span class="text-sm text-slate-200"><strong class="text-amber-400">Thin Slice
+                                    Digi:</strong> Gereksiz maliyeti ne kadar budar ve sistemi ne kadar yalın kurarsak o
+                                kadar değer üretiriz.</span>
                         </div>
                     </div>
                 </div>
@@ -238,30 +291,39 @@
     <section class="py-16 sm:py-24 bg-slate-100 border-y border-slate-200">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">Thin Slice Digi Çözüm Mimarisi</span>
+                <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">Thin Slice Digi
+                    Çözüm Mimarisi</span>
                 <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-900 mt-2 mb-4">
                     Aşamalı, Ölçülebilir ve Risksiz Teknoloji Yönetimi
                 </h2>
                 <p class="text-slate-600 text-base sm:text-lg">
-                    Şirketinizi milyonluk tek seferlik risklere sokmak yerine, önce röntgeni çekiyor; ardından somut finansal geri dönüş (ROI) üreten ince dilimlerle büyümenize liderlik ediyoruz.
+                    Şirketinizi milyonluk tek seferlik risklere sokmak yerine, önce röntgeni çekiyor; ardından somut
+                    finansal geri dönüş (ROI) üreten ince dilimlerle büyümenize liderlik ediyoruz.
                 </p>
             </div>
 
             <!-- 3 Katmanlı Değer Merdiveni (Value Ladder) -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-14 items-stretch">
                 <!-- Paket 1: Kapı Açıcı (Öne Çıkan) -->
-                <div class="bg-white rounded-3xl p-8 border-2 border-amber-500 shadow-xl flex flex-col justify-between relative">
-                    <div class="absolute -top-3.5 left-6 px-3.5 py-1 rounded-full bg-amber-600 text-white text-xs font-extrabold uppercase tracking-wider shadow">
+                <div
+                    class="bg-white rounded-3xl p-8 border-2 border-amber-500 shadow-xl flex flex-col justify-between relative">
+                    <div
+                        class="absolute -top-3.5 left-6 px-3.5 py-1 rounded-full bg-amber-600 text-white text-xs font-extrabold uppercase tracking-wider shadow">
                         1. Adım • Kapı Açıcı Paket
                     </div>
                     <div>
                         <div class="flex items-center justify-between mt-2 mb-3">
-                            <span class="text-xs font-bold text-navy-800 bg-slate-100 px-3 py-1 rounded-lg">10 İş Günü (2 Hafta)</span>
-                            <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">%20 Tasarruf Garantili</span>
+                            <span class="text-xs font-bold text-navy-800 bg-slate-100 px-3 py-1 rounded-lg">10 İş Günü
+                                (2 Hafta)</span>
+                            <span
+                                class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">%20
+                                Tasarruf Garantili</span>
                         </div>
-                        <h3 class="text-xl font-extrabold text-navy-900 mb-3">2 Haftalık Teknik Check-Up & Mimari Koruma</h3>
+                        <h3 class="text-xl font-extrabold text-navy-900 mb-3">2 Haftalık Teknik Check-Up & Mimari Koruma
+                        </h3>
                         <p class="text-sm text-slate-600 leading-relaxed mb-5">
-                            Masanızdaki ERP/yazılım tekliflerinin, sözleşme maddelerinin ve mevcut altyapınızın bağımsız mühendislik denetimi.
+                            Masanızdaki ERP/yazılım tekliflerinin, sözleşme maddelerinin ve mevcut altyapınızın bağımsız
+                            mühendislik denetimi.
                         </p>
                         <ul class="space-y-2.5 text-sm text-slate-700 mb-6 border-t border-slate-100 pt-4">
                             <li class="flex items-start gap-2.5">
@@ -283,7 +345,8 @@
                         </ul>
                     </div>
                     <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200">
-                        <div class="text-[11px] font-bold uppercase text-slate-500">İlk 3 Referans KOBİ İçin Lansman Fiyatı</div>
+                        <div class="text-[11px] font-bold uppercase text-slate-500">İlk 3 Referans KOBİ İçin Lansman
+                            Fiyatı</div>
                         <div class="flex items-baseline gap-2 mt-1">
                             <span class="text-sm text-slate-400 line-through font-semibold">75.000 TL</span>
                             <span class="text-2xl font-extrabold text-navy-900">45.000 TL</span>
@@ -294,15 +357,20 @@
                 </div>
 
                 <!-- Paket 2: Thin Slice Dönüşüm Sprintleri -->
-                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                <div
+                    class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-3">
-                            <span class="text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-lg border border-amber-200">2. Adım • Uygulama Fazı</span>
+                            <span
+                                class="text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-lg border border-amber-200">2.
+                                Adım • Uygulama Fazı</span>
                             <span class="text-xs font-bold text-slate-500">30 – 90 Gün</span>
                         </div>
-                        <h3 class="text-xl font-extrabold text-navy-900 mb-3">İnce Dilim (Thin Slice) Dönüşüm Sprintleri</h3>
+                        <h3 class="text-xl font-extrabold text-navy-900 mb-3">İnce Dilim (Thin Slice) Dönüşüm Sprintleri
+                        </h3>
                         <p class="text-sm text-slate-600 leading-relaxed mb-5">
-                            12 ay süren dev yazılım riskleri yerine, şirkete bugün en çok nakit veya hız kaybettiren tek darboğazı modüler mimariyle canlıya alıyoruz.
+                            12 ay süren dev yazılım riskleri yerine, şirkete bugün en çok nakit veya hız kaybettiren tek
+                            darboğazı modüler mimariyle canlıya alıyoruz.
                         </p>
                         <ul class="space-y-2.5 text-sm text-slate-700 mb-6 border-t border-slate-100 pt-4">
                             <li class="flex items-start gap-2.5">
@@ -325,21 +393,26 @@
                     </div>
                     <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200">
                         <div class="text-[11px] font-bold uppercase text-slate-500">Modüler Sprint Modeli</div>
-                        <div class="text-base font-bold text-navy-900 mt-1">Check-Up Sonrası Kapsama Özel Net Bütçe</div>
-                        <div class="text-[11px] text-slate-500 mt-1">Hızlı ROI odaklı fazlandırılmış teslimat planı</div>
+                        <div class="text-base font-bold text-navy-900 mt-1">Check-Up Sonrası Kapsama Özel Net Bütçe
+                        </div>
+                        <div class="text-[11px] text-slate-500 mt-1">Hızlı ROI odaklı fazlandırılmış teslimat planı
+                        </div>
                     </div>
                 </div>
 
                 <!-- Paket 3: Fractional CTO Liderliği -->
-                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                <div
+                    class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-3">
-                            <span class="text-xs font-bold text-navy-800 bg-slate-100 px-3 py-1 rounded-lg">3. Adım • Sürekli Liderlik</span>
+                            <span class="text-xs font-bold text-navy-800 bg-slate-100 px-3 py-1 rounded-lg">3. Adım •
+                                Sürekli Liderlik</span>
                             <span class="text-xs font-bold text-slate-500">Aylık Retainer</span>
                         </div>
                         <h3 class="text-xl font-extrabold text-navy-900 mb-3">Fractional CTO Liderliği</h3>
                         <p class="text-sm text-slate-600 leading-relaxed mb-5">
-                            Tam zamanlı bir Teknoloji Direktörünün yıllık milyonluk maliyeti olmadan, yönetim kurulunuzun yanında kıdemli teknoloji lideri bulundurun.
+                            Tam zamanlı bir Teknoloji Direktörünün yıllık milyonluk maliyeti olmadan, yönetim
+                            kurulunuzun yanında kıdemli teknoloji lideri bulundurun.
                         </p>
                         <ul class="space-y-2.5 text-sm text-slate-700 mb-6 border-t border-slate-100 pt-4">
                             <li class="flex items-start gap-2.5">
@@ -363,7 +436,8 @@
                     <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200">
                         <div class="text-[11px] font-bold uppercase text-slate-500">Esnek Yönetim Modeli</div>
                         <div class="text-base font-bold text-navy-900 mt-1">Tam Zamanlı CTO Maliyetinin %20'sine</div>
-                        <div class="text-[11px] text-slate-500 mt-1">İstediğiniz zaman ölçeklenebilir aylık liderlik</div>
+                        <div class="text-[11px] text-slate-500 mt-1">İstediğiniz zaman ölçeklenebilir aylık liderlik
+                        </div>
                     </div>
                 </div>
             </div>
@@ -372,7 +446,8 @@
             <div class="bg-white rounded-3xl border-2 border-emerald-500/80 p-8 sm:p-10 shadow-lg">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-8 space-y-3">
-                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase tracking-wide">
+                        <div
+                            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase tracking-wide">
                             <i data-lucide="award" class="w-4 h-4"></i>
                             <span>Thin Slice Digi %100 Risksiz Değer Garantisi</span>
                         </div>
@@ -380,12 +455,15 @@
                             En Az %20 Tasarruf veya Risk Koruması Bulamazsak Kalan %50 Ödemeyi Almıyoruz
                         </h3>
                         <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                            2 Haftalık Teknik Check-Up sonunda masanızdaki yazılım teklifinden veya mevcut sistem israfınızdan <strong>en az %20 kadar somut finansal koruma</strong> raporlayamazsak, rapor teslimindeki kalan %50 ödemeyi kesinlikle talep etmiyoruz.
+                            2 Haftalık Teknik Check-Up sonunda masanızdaki yazılım teklifinden veya mevcut sistem
+                            israfınızdan <strong>en az %20 kadar somut finansal koruma</strong> raporlayamazsak, rapor
+                            teslimindeki kalan %50 ödemeyi kesinlikle talep etmiyoruz.
                         </p>
                     </div>
 
                     <div class="lg:col-span-4 text-center">
-                        <a href="#teshis-hunisi" class="w-full inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm sm:text-base px-6 py-4 rounded-xl transition-all shadow-md">
+                        <a href="#teshis-hunisi"
+                            class="w-full inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm sm:text-base px-6 py-4 rounded-xl transition-all shadow-md">
                             <span>Şirketiniz İçin Uygunluk Kontrolü Yapın</span>
                             <i data-lucide="arrow-right" class="w-4 h-4 text-amber-400"></i>
                         </a>
@@ -402,23 +480,27 @@
                 <!-- Sol Kurucu & Baş Mimar Kartı -->
                 <div class="lg:col-span-5">
                     <div class="bg-navy-900 rounded-3xl p-8 text-white shadow-xl border border-slate-800">
-                        <div class="inline-block px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider mb-5">
+                        <div
+                            class="inline-block px-3 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider mb-5">
                             Thin Slice Digi Arkasındaki Güç
                         </div>
                         <div class="flex items-center gap-4 mb-6">
-                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-2xl font-extrabold text-white shadow-lg shrink-0">
+                            <div
+                                class="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-2xl font-extrabold text-white shadow-lg shrink-0">
                                 NA
                             </div>
                             <div>
                                 <h3 class="text-xl font-bold text-white">Nadir Aşcıoğlu</h3>
-                                <p class="text-amber-400 text-sm font-medium">Kurucu & Baş Mimar (Principal Architect)</p>
+                                <p class="text-amber-400 text-sm font-medium">Kurucu & Baş Mimar (Principal Architect)
+                                </p>
                             </div>
                         </div>
 
                         <ul class="space-y-3.5 text-sm text-slate-300 border-t border-slate-800 pt-6">
                             <li class="flex items-center gap-3">
                                 <i data-lucide="check-circle" class="w-5 h-5 text-amber-500 shrink-0"></i>
-                                <span><strong class="text-white">29+ Yıl</strong> Uçtan Uca Yazılım Geliştirme (SDLC)</span>
+                                <span><strong class="text-white">29+ Yıl</strong> Uçtan Uca Yazılım Geliştirme
+                                    (SDLC)</span>
                             </li>
                             <li class="flex items-center gap-3">
                                 <i data-lucide="check-circle" class="w-5 h-5 text-amber-500 shrink-0"></i>
@@ -426,15 +508,18 @@
                             </li>
                             <li class="flex items-center gap-3">
                                 <i data-lucide="check-circle" class="w-5 h-5 text-amber-500 shrink-0"></i>
-                                <span><strong class="text-white">IIBA CBAP / CCBA</strong> İş & Sistem Analizi Uzmanlığı</span>
+                                <span><strong class="text-white">IIBA CBAP / CCBA</strong> İş & Sistem Analizi
+                                    Uzmanlığı</span>
                             </li>
                             <li class="flex items-center gap-3">
                                 <i data-lucide="check-circle" class="w-5 h-5 text-amber-500 shrink-0"></i>
-                                <span><strong class="text-white">PMI / Agile / Hybrid</strong> Proje & Risk Yönetimi</span>
+                                <span><strong class="text-white">PMI / Agile / Hybrid</strong> Proje & Risk
+                                    Yönetimi</span>
                             </li>
                             <li class="flex items-center gap-3">
                                 <i data-lucide="check-circle" class="w-5 h-5 text-emerald-400 shrink-0"></i>
-                                <span><strong class="text-white">Bağımsız Denetçi (PSI)</strong> & Tedarikçi Değerlendirme</span>
+                                <span><strong class="text-white">Bağımsız Denetçi (PSI)</strong> & Tedarikçi
+                                    Değerlendirme</span>
                             </li>
                         </ul>
                     </div>
@@ -442,20 +527,33 @@
 
                 <!-- Sağ Açıklama Metni -->
                 <div class="lg:col-span-7 space-y-6">
-                    <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">Kurucu & Baş Mimar Güvencesi</span>
+                    <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">Kurucu & Baş
+                        Mimar Güvencesi</span>
                     <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-900 leading-tight">
-                        Yazılım Satmıyoruz, Yatırımınızı Koruyoruz: Patron ile Tedarikçi Arasındaki Dil Bariyerini Kaldırıyoruz
+                        Yazılım Satmıyoruz, Yatırımınızı Koruyoruz: Patron ile Tedarikçi Arasındaki Dil Bariyerini
+                        Kaldırıyoruz
                     </h2>
                     <p class="text-slate-600 text-base leading-relaxed">
-                        KOBİ patronu ticari sonuç konuşur: <em>"Maliyetim düşsün, stoklarım şaşmasın, tahsilatım hızlansın."</em> Yazılım firması ise teknik jargon arkasına saklanır: <em>"Mikroservis, API entegrasyonu, adam/gün uyarlama bedeli."</em>
+                        KOBİ patronu ticari sonuç konuşur: <em>"Maliyetim düşsün, stoklarım şaşmasın, tahsilatım
+                            hızlansın."</em> Yazılım firması ise teknik jargon arkasına saklanır: <em>"Mikroservis, API
+                            entegrasyonu, adam/gün uyarlama bedeli."</em>
                     </p>
                     <p class="text-slate-600 text-base leading-relaxed">
-                        Kurucumuz ve Baş Mimarımız <strong class="text-navy-900">Nadir Aşcıoğlu</strong>'nun 29 yılı aşkın kurumsal sistem mimarisi (Telekom BSS/OSS, e-Kimlik, Biyometrik sistemler), sözleşme ve bağımsız tedarikçi denetimi (PSI) birikimiyle <strong class="text-navy-900">Thin Slice Digi</strong>, hiçbir yazılım firmasının bayisi olmadan tamamen sizin masanızda oturur.
+                        Kurucumuz ve Baş Mimarımız <strong class="text-navy-900">Nadir Aşcıoğlu</strong>'nun 29 yılı
+                        aşkın kurumsal sistem mimarisi (Telekom BSS/OSS, e-Kimlik, Biyometrik sistemler), sözleşme ve
+                        bağımsız tedarikçi denetimi (PSI) birikimiyle <strong class="text-navy-900">Thin Slice
+                            Digi</strong>, hiçbir yazılım firmasının bayisi olmadan tamamen sizin masanızda oturur.
                     </p>
                     <div class="pt-2 flex flex-wrap gap-3">
-                        <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-navy-900 text-xs font-bold border border-slate-200">%0 Yazılım Komisyonu</span>
-                        <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-navy-900 text-xs font-bold border border-slate-200">%100 Tarafsız Mühendislik</span>
-                        <span class="px-3.5 py-2 rounded-xl bg-slate-100 text-navy-900 text-xs font-bold border border-slate-200">Yönetim Kurulu Düzeyinde Temsil</span>
+                        <span
+                            class="px-3.5 py-2 rounded-xl bg-slate-100 text-navy-900 text-xs font-bold border border-slate-200">%0
+                            Yazılım Komisyonu</span>
+                        <span
+                            class="px-3.5 py-2 rounded-xl bg-slate-100 text-navy-900 text-xs font-bold border border-slate-200">%100
+                            Tarafsız Mühendislik</span>
+                        <span
+                            class="px-3.5 py-2 rounded-xl bg-slate-100 text-navy-900 text-xs font-bold border border-slate-200">Yönetim
+                            Kurulu Düzeyinde Temsil</span>
                     </div>
                 </div>
             </div>
@@ -465,40 +563,53 @@
     <!-- BÖLÜM 5: LEAD MAGNET BÖLÜMÜ (7 KRİTİK TEKNİK KONTROL REHBERİ) -->
     <section id="lead-magnet-section" class="py-16 sm:py-20 bg-navy-800 text-white">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-navy-900 rounded-3xl p-8 sm:p-12 border border-slate-700 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div
+                class="bg-navy-900 rounded-3xl p-8 sm:p-12 border border-slate-700 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-7 space-y-4">
-                    <div class="inline-flex items-center gap-2 text-amber-400 text-xs font-bold uppercase tracking-wider">
+                    <div
+                        class="inline-flex items-center gap-2 text-amber-400 text-xs font-bold uppercase tracking-wider">
                         <i data-lucide="file-text" class="w-4 h-4"></i>
                         <span>Thin Slice Digi • Ücretsiz KOBİ Patronu Rehberi</span>
                     </div>
                     <h2 class="text-2xl sm:text-3xl font-extrabold leading-snug">
-                        ERP ve Özel Yazılım Sözleşmesi İmzalamadan Önce Tedarikçiye Sorulması Gereken 7 Kritik Teknik Kontrol
+                        ERP ve Özel Yazılım Sözleşmesi İmzalamadan Önce Tedarikçiye Sorulması Gereken 7 Kritik Teknik
+                        Kontrol
                     </h2>
                     <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                        Görüşmeye henüz hazır değilseniz bile, yazılım firmasıyla masaya oturmadan önce mutlaka sormanız gereken 7 hayati teknik soruyu ve sözleşmeye ekletmeniz gereken koruma maddelerini hemen ücretsiz inceleyin ve PDF olarak indirin.
+                        Görüşmeye henüz hazır değilseniz bile, yazılım firmasıyla masaya oturmadan önce mutlaka sormanız
+                        gereken 7 hayati teknik soruyu ve sözleşmeye ekletmeniz gereken koruma maddelerini hemen
+                        ücretsiz inceleyin ve PDF olarak indirin.
                     </p>
                     <div class="flex flex-wrap gap-4 text-xs text-slate-400 pt-2">
-                        <span class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-amber-500"></i> Veri Esareti (Vendor Lock-in) Testi</span>
-                        <span class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-amber-500"></i> Lisans Artış Tavanı Kontrolü</span>
-                        <span class="flex items-center gap-1.5"><i data-lucide="check" class="w-4 h-4 text-amber-500"></i> SLA & Ceza Maddeleri</span>
+                        <span class="flex items-center gap-1.5"><i data-lucide="check"
+                                class="w-4 h-4 text-amber-500"></i> Veri Esareti (Vendor Lock-in) Testi</span>
+                        <span class="flex items-center gap-1.5"><i data-lucide="check"
+                                class="w-4 h-4 text-amber-500"></i> Lisans Artış Tavanı Kontrolü</span>
+                        <span class="flex items-center gap-1.5"><i data-lucide="check"
+                                class="w-4 h-4 text-amber-500"></i> SLA & Ceza Maddeleri</span>
                     </div>
                 </div>
 
                 <div class="lg:col-span-5">
-                    <form onsubmit="handleLeadSubmit(event, 'inline')" class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700 space-y-4">
+                    <form onsubmit="handleLeadSubmit(event, 'inline')"
+                        class="bg-slate-800/80 p-6 rounded-2xl border border-slate-700 space-y-4">
                         <div>
                             <label class="block text-xs font-semibold text-slate-300 mb-1">Adınız Soyadınız *</label>
-                            <input type="text" id="inline-name" required placeholder="Örn: Ahmet Yılmaz" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-600 text-white text-sm focus:outline-none focus:border-amber-500">
+                            <input type="text" id="inline-name" required placeholder="Örn: Ahmet Yılmaz"
+                                class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-600 text-white text-sm focus:outline-none focus:border-amber-500">
                         </div>
                         <div>
                             <label class="block text-xs font-semibold text-slate-300 mb-1">Şirket Adı *</label>
-                            <input type="text" id="inline-company" required placeholder="Örn: Yılmaz Makina A.Ş." class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-600 text-white text-sm focus:outline-none focus:border-amber-500">
+                            <input type="text" id="inline-company" required placeholder="Örn: Yılmaz Makina A.Ş."
+                                class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-600 text-white text-sm focus:outline-none focus:border-amber-500">
                         </div>
                         <div>
                             <label class="block text-xs font-semibold text-slate-300 mb-1">Kurumsal E-posta *</label>
-                            <input type="email" id="inline-email" required placeholder="ahmet@sirketiniz.com" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-600 text-white text-sm focus:outline-none focus:border-amber-500">
+                            <input type="email" id="inline-email" required placeholder="ahmet@sirketiniz.com"
+                                class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-600 text-white text-sm focus:outline-none focus:border-amber-500">
                         </div>
-                        <button type="submit" class="w-full bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm py-3.5 px-5 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2">
+                        <button type="submit"
+                            class="w-full bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm py-3.5 px-5 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2">
                             <i data-lucide="download" class="w-4 h-4"></i>
                             <span>Rehberi Şimdi Aç ve PDF İndir</span>
                         </button>
@@ -512,12 +623,14 @@
     <section id="teshis-hunisi" class="py-16 sm:py-24 bg-slate-50">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">Thin Slice Digi • Ön Değerlendirme</span>
+                <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">Thin Slice Digi • Ön
+                    Değerlendirme</span>
                 <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-900 mt-2 mb-3">
                     30 Dakikalık Ücretsiz Mimari Ön Değerlendirme Planlayın
                 </h2>
                 <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto">
-                    Görüşmemizin en yüksek verimle geçmesi için aşağıdaki 3 kısa teşhis adımını tamamlayın ve takvimden size uygun zaman dilimini seçin.
+                    Görüşmemizin en yüksek verimle geçmesi için aşağıdaki 3 kısa teşhis adımını tamamlayın ve takvimden
+                    size uygun zaman dilimini seçin.
                 </p>
             </div>
 
@@ -526,17 +639,20 @@
                 <!-- İlerleme Çubuğu (Progress Bar) -->
                 <div class="bg-navy-900 px-6 sm:px-10 py-5 flex items-center justify-between text-xs sm:text-sm">
                     <div class="flex items-center gap-2 text-amber-400 font-bold" id="step-indicator-1">
-                        <span class="w-6 h-6 rounded-full bg-amber-600 text-white flex items-center justify-center text-xs">1</span>
+                        <span
+                            class="w-6 h-6 rounded-full bg-amber-600 text-white flex items-center justify-center text-xs">1</span>
                         <span>Teşhis & Eleme</span>
                     </div>
                     <div class="h-0.5 flex-1 mx-3 bg-slate-700" id="progress-line-1"></div>
                     <div class="flex items-center gap-2 text-slate-400 font-semibold" id="step-indicator-2">
-                        <span class="w-6 h-6 rounded-full bg-slate-700 text-slate-300 flex items-center justify-center text-xs">2</span>
+                        <span
+                            class="w-6 h-6 rounded-full bg-slate-700 text-slate-300 flex items-center justify-center text-xs">2</span>
                         <span>Müsaitlik Seçimi</span>
                     </div>
                     <div class="h-0.5 flex-1 mx-3 bg-slate-700" id="progress-line-2"></div>
                     <div class="flex items-center gap-2 text-slate-400 font-semibold" id="step-indicator-3">
-                        <span class="w-6 h-6 rounded-full bg-slate-700 text-slate-300 flex items-center justify-center text-xs">3</span>
+                        <span
+                            class="w-6 h-6 rounded-full bg-slate-700 text-slate-300 flex items-center justify-center text-xs">3</span>
                         <span>Onay & NDA Güvencesi</span>
                     </div>
                 </div>
@@ -545,20 +661,27 @@
                     <!-- ADIM 1: TEŞHİS & ELEME FORMU -->
                     <div id="funnel-step-1" class="space-y-6">
                         <div>
-                            <h3 class="text-xl font-bold text-navy-900">1. Şirket Profili ve Mevcut Teknoloji Gündeminiz</h3>
-                            <p class="text-sm text-slate-500 mt-1">Altyapı ölçeğinize uygun mimari çerçeveyi belirlememize yardımcı olur.</p>
+                            <h3 class="text-xl font-bold text-navy-900">1. Şirket Profili ve Mevcut Teknoloji Gündeminiz
+                            </h3>
+                            <p class="text-sm text-slate-500 mt-1">Altyapı ölçeğinize uygun mimari çerçeveyi
+                                belirlememize yardımcı olur.</p>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label class="block text-sm font-semibold text-navy-900 mb-1.5">Şirket Adı *</label>
-                                <input type="text" id="funnel-company-input" placeholder="Örn: Yılmaz Makina A.Ş." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-amber-500">
+                                <input type="text" id="funnel-company-input" placeholder="Örn: Yılmaz Makina A.Ş."
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-amber-500">
                             </div>
                             <div>
-                                <label class="block text-sm font-semibold text-navy-900 mb-1.5">Tahmini Proje / Yazılım Bütçesi *</label>
-                                <select id="funnel-budget" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-amber-500 bg-white">
+                                <label class="block text-sm font-semibold text-navy-900 mb-1.5">Tahmini Proje / Yazılım
+                                    Bütçesi *</label>
+                                <select id="funnel-budget"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-amber-500 bg-white">
                                     <option value="">Seçiniz...</option>
-                                    <option value="Henüz teklif aşamasında değiliz / Mevcut sistemi iyileştirmek istiyoruz">Henüz teklif aşamasında değiliz / Mevcut sistemi iyileştiriyoruz</option>
+                                    <option
+                                        value="Henüz teklif aşamasında değiliz / Mevcut sistemi iyileştirmek istiyoruz">
+                                        Henüz teklif aşamasında değiliz / Mevcut sistemi iyileştiriyoruz</option>
                                     <option value="250.000 TL – 500.000 TL">250.000 TL – 500.000 TL</option>
                                     <option value="500.000 TL – 1.500.000 TL">500.000 TL – 1.500.000 TL</option>
                                     <option value="1.500.000 TL ve üzeri">1.500.000 TL ve üzeri</option>
@@ -567,21 +690,28 @@
                         </div>
 
                         <div>
-                            <label class="block text-sm font-semibold text-navy-900 mb-2">Toplam Çalışan Sayısı *</label>
+                            <label class="block text-sm font-semibold text-navy-900 mb-2">Toplam Çalışan Sayısı
+                                *</label>
                             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                                <button type="button" onclick="selectEmployees('1–15 Çalışan', this)" class="emp-option text-left p-4 rounded-xl border-2 border-slate-200 hover:border-amber-500 transition-all group">
+                                <button type="button" onclick="selectEmployees('1–15 Çalışan', this)"
+                                    class="emp-option text-left p-4 rounded-xl border-2 border-slate-200 hover:border-amber-500 transition-all group">
                                     <div class="font-bold text-sm text-navy-900 group-hover:text-amber-600">1 – 15</div>
                                     <div class="text-[11px] text-slate-500 mt-0.5">Mikro İşletme</div>
                                 </button>
-                                <button type="button" onclick="selectEmployees('20–50 Çalışan', this)" class="emp-option text-left p-4 rounded-xl border-2 border-slate-200 hover:border-amber-500 transition-all group">
-                                    <div class="font-bold text-sm text-navy-900 group-hover:text-amber-600">20 – 50</div>
+                                <button type="button" onclick="selectEmployees('20–50 Çalışan', this)"
+                                    class="emp-option text-left p-4 rounded-xl border-2 border-slate-200 hover:border-amber-500 transition-all group">
+                                    <div class="font-bold text-sm text-navy-900 group-hover:text-amber-600">20 – 50
+                                    </div>
                                     <div class="text-[11px] text-slate-500 mt-0.5">Büyüyen KOBİ</div>
                                 </button>
-                                <button type="button" onclick="selectEmployees('50–150 Çalışan', this)" class="emp-option text-left p-4 rounded-xl border-2 border-slate-200 hover:border-amber-500 transition-all group">
-                                    <div class="font-bold text-sm text-navy-900 group-hover:text-amber-600">50 – 150</div>
+                                <button type="button" onclick="selectEmployees('50–150 Çalışan', this)"
+                                    class="emp-option text-left p-4 rounded-xl border-2 border-slate-200 hover:border-amber-500 transition-all group">
+                                    <div class="font-bold text-sm text-navy-900 group-hover:text-amber-600">50 – 150
+                                    </div>
                                     <div class="text-[11px] text-slate-500 mt-0.5">Orta Ölçekli</div>
                                 </button>
-                                <button type="button" onclick="selectEmployees('150+ Çalışan', this)" class="emp-option text-left p-4 rounded-xl border-2 border-slate-200 hover:border-amber-500 transition-all group">
+                                <button type="button" onclick="selectEmployees('150+ Çalışan', this)"
+                                    class="emp-option text-left p-4 rounded-xl border-2 border-slate-200 hover:border-amber-500 transition-all group">
                                     <div class="font-bold text-sm text-navy-900 group-hover:text-amber-600">150+</div>
                                     <div class="text-[11px] text-slate-500 mt-0.5">Kurumsal / Çok Şubeli</div>
                                 </button>
@@ -589,20 +719,28 @@
                         </div>
 
                         <div>
-                            <label class="block text-sm font-semibold text-navy-900 mb-2">Masadaki Mevcut Durumunuz *</label>
-                            <select id="funnel-bottleneck" class="w-full px-4 py-3.5 rounded-xl border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-amber-500 bg-white">
+                            <label class="block text-sm font-semibold text-navy-900 mb-2">Masadaki Mevcut Durumunuz
+                                *</label>
+                            <select id="funnel-bottleneck"
+                                class="w-full px-4 py-3.5 rounded-xl border border-slate-300 text-sm text-navy-900 focus:outline-none focus:border-amber-500 bg-white">
                                 <option value="">Seçiniz...</option>
-                                <option value="Yeni ERP / Özel Yazılım teklifi var (Sözleşme öncesi denetim)">Yeni ERP / Özel Yazılım teklifi var (Sözleşme öncesi denetim)</option>
-                                <option value="Mevcut yazılım projesi tıkandı, bitmiyor ve ek maliyet çıkıyor">Mevcut yazılım projesi tıkandı, bitmiyor ve ek maliyet çıkıyor</option>
-                                <option value="Genel dijital mimari check-up ve Excel darboğazlarını çözme">Genel dijital mimari check-up ve Excel darboğazlarını çözme</option>
-                                <option value="Yazılım kararlarımızı yönetecek Fractional CTO liderliği arıyoruz">Yazılım kararlarımızı yönetecek Fractional CTO liderliği arıyoruz</option>
+                                <option value="Yeni ERP / Özel Yazılım teklifi var (Sözleşme öncesi denetim)">Yeni ERP /
+                                    Özel Yazılım teklifi var (Sözleşme öncesi denetim)</option>
+                                <option value="Mevcut yazılım projesi tıkandı, bitmiyor ve ek maliyet çıkıyor">Mevcut
+                                    yazılım projesi tıkandı, bitmiyor ve ek maliyet çıkıyor</option>
+                                <option value="Genel dijital mimari check-up ve Excel darboğazlarını çözme">Genel
+                                    dijital mimari check-up ve Excel darboğazlarını çözme</option>
+                                <option value="Yazılım kararlarımızı yönetecek Fractional CTO liderliği arıyoruz">
+                                    Yazılım kararlarımızı yönetecek Fractional CTO liderliği arıyoruz</option>
                             </select>
                         </div>
 
-                        <div id="step-1-error" class="hidden text-sm text-red-600 font-medium">Lütfen şirket adı, çalışan sayısı, bütçe aralığı ve mevcut durumunuzu eksiksiz seçin.</div>
+                        <div id="step-1-error" class="hidden text-sm text-red-600 font-medium">Lütfen şirket adı,
+                            çalışan sayısı, bütçe aralığı ve mevcut durumunuzu eksiksiz seçin.</div>
 
                         <div class="pt-2 flex justify-end">
-                            <button type="button" onclick="goToStep(2)" class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm px-7 py-3.5 rounded-xl transition-all">
+                            <button type="button" onclick="goToStep(2)"
+                                class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm px-7 py-3.5 rounded-xl transition-all">
                                 <span>Müsaitlik Seçimine Geç</span>
                                 <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </button>
@@ -612,33 +750,40 @@
                     <!-- ADIM 2: MÜSAİTLİK SEÇİMİ (SALI & PERŞEMBE KISITLILIK PRENSİBİ) -->
                     <div id="funnel-step-2" class="hidden space-y-6">
                         <div>
-                            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-lg border border-amber-200 mb-2">
+                            <div
+                                class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-lg border border-amber-200 mb-2">
                                 <i data-lucide="clock" class="w-3.5 h-3.5"></i>
                                 <span>Haftalık Sınırlı Ön Değerlendirme Kontenjanı (Salı & Perşembe)</span>
                             </div>
                             <h3 class="text-xl font-bold text-navy-900">2. Görüşme Günü ve Saatini Seçin</h3>
-                            <p class="text-sm text-slate-500 mt-1">Baş Mimar Nadir Aşcıoğlu ile 30 dakikalık birebir online strateji görüşmesi için uygun slotu belirleyin.</p>
+                            <p class="text-sm text-slate-500 mt-1">Baş Mimar Nadir Aşcıoğlu ile 30 dakikalık birebir
+                                online strateji görüşmesi için uygun slotu belirleyin.</p>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                             <div>
-                                <label class="block text-xs font-bold uppercase text-slate-500 mb-2.5">Uygun Gün (Salı / Perşembe) *</label>
+                                <label class="block text-xs font-bold uppercase text-slate-500 mb-2.5">Uygun Gün (Salı /
+                                    Perşembe) *</label>
                                 <div class="space-y-2.5" id="date-slots">
                                     <!-- JS ile önümüzdeki Salı & Perşembe günleri doldurulacak -->
                                 </div>
                             </div>
                             <div>
-                                <label class="block text-xs font-bold uppercase text-slate-500 mb-2.5">Uygun Saat Dilimi *</label>
+                                <label class="block text-xs font-bold uppercase text-slate-500 mb-2.5">Uygun Saat Dilimi
+                                    *</label>
                                 <div class="space-y-2.5" id="time-slots">
-                                    <button type="button" onclick="selectTime('14:00', this)" class="time-btn w-full py-3 px-4 rounded-xl border border-slate-300 text-sm font-semibold text-navy-900 hover:border-amber-500 text-left flex items-center justify-between">
+                                    <button type="button" onclick="selectTime('14:00', this)"
+                                        class="time-btn w-full py-3 px-4 rounded-xl border border-slate-300 text-sm font-semibold text-navy-900 hover:border-amber-500 text-left flex items-center justify-between">
                                         <span>14:00 – 14:30</span>
                                         <span class="text-xs text-emerald-600 font-bold">Müsait</span>
                                     </button>
-                                    <button type="button" onclick="selectTime('15:30', this)" class="time-btn w-full py-3 px-4 rounded-xl border border-slate-300 text-sm font-semibold text-navy-900 hover:border-amber-500 text-left flex items-center justify-between">
+                                    <button type="button" onclick="selectTime('15:30', this)"
+                                        class="time-btn w-full py-3 px-4 rounded-xl border border-slate-300 text-sm font-semibold text-navy-900 hover:border-amber-500 text-left flex items-center justify-between">
                                         <span>15:30 – 16:00</span>
                                         <span class="text-xs text-emerald-600 font-bold">Müsait</span>
                                     </button>
-                                    <button type="button" onclick="selectTime('16:30', this)" class="time-btn w-full py-3 px-4 rounded-xl border border-slate-300 text-sm font-semibold text-navy-900 hover:border-amber-500 text-left flex items-center justify-between">
+                                    <button type="button" onclick="selectTime('16:30', this)"
+                                        class="time-btn w-full py-3 px-4 rounded-xl border border-slate-300 text-sm font-semibold text-navy-900 hover:border-amber-500 text-left flex items-center justify-between">
                                         <span>16:30 – 17:00</span>
                                         <span class="text-xs text-emerald-600 font-bold">Müsait</span>
                                     </button>
@@ -646,13 +791,16 @@
                             </div>
                         </div>
 
-                        <div id="step-2-error" class="hidden text-sm text-red-600 font-medium">Lütfen devam etmek için bir görüşme günü ve saati seçin.</div>
+                        <div id="step-2-error" class="hidden text-sm text-red-600 font-medium">Lütfen devam etmek için
+                            bir görüşme günü ve saati seçin.</div>
 
                         <div class="pt-4 flex items-center justify-between">
-                            <button type="button" onclick="goToStep(1)" class="text-sm font-semibold text-slate-500 hover:text-navy-900">
+                            <button type="button" onclick="goToStep(1)"
+                                class="text-sm font-semibold text-slate-500 hover:text-navy-900">
                                 ← Geri Dön
                             </button>
-                            <button type="button" onclick="goToStep(3)" class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm px-7 py-3.5 rounded-xl transition-all">
+                            <button type="button" onclick="goToStep(3)"
+                                class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm px-7 py-3.5 rounded-xl transition-all">
                                 <span>İletişim ve Onay Adımına Geç</span>
                                 <i data-lucide="arrow-right" class="w-4 h-4"></i>
                             </button>
@@ -663,43 +811,57 @@
                     <div id="funnel-step-3" class="hidden space-y-6">
                         <div>
                             <h3 class="text-xl font-bold text-navy-900">3. İletişim Bilgileriniz ve Randevu Onayı</h3>
-                            <p class="text-sm text-slate-500 mt-1">Toplantı bağlantısı ve karşılıklı gizlilik (NDA) taahhüt özeti kurumsal e-postanıza gönderilecektir.</p>
+                            <p class="text-sm text-slate-500 mt-1">Toplantı bağlantısı ve karşılıklı gizlilik (NDA)
+                                taahhüt özeti kurumsal e-postanıza gönderilecektir.</p>
                         </div>
 
                         <!-- Seçilen Özeti Göster -->
-                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+                        <div
+                            class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
                             <span class="text-slate-600">Seçilen Randevu Zamanı:</span>
                             <span class="font-bold text-amber-700" id="preview-datetime"></span>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
-                                <label class="block text-xs font-semibold text-slate-700 mb-1">Adınız Soyadınız & Ünvanınız *</label>
-                                <input type="text" id="app-name" required placeholder="Örn: Mehmet Demir - Genel Müdür" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Adınız Soyadınız &
+                                    Ünvanınız *</label>
+                                <input type="text" id="app-name" required placeholder="Örn: Mehmet Demir - Genel Müdür"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
                             </div>
                             <div>
-                                <label class="block text-xs font-semibold text-slate-700 mb-1">Telefon Numaranız *</label>
-                                <input type="tel" id="app-phone" required placeholder="05XX XXX XX XX" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Telefon Numaranız
+                                    *</label>
+                                <input type="tel" id="app-phone" required placeholder="05XX XXX XX XX"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
                             </div>
                             <div class="sm:col-span-2">
-                                <label class="block text-xs font-semibold text-slate-700 mb-1">Kurumsal E-posta Adresiniz *</label>
-                                <input type="email" id="app-email" required placeholder="mehmet@sirketiniz.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Kurumsal E-posta
+                                    Adresiniz *</label>
+                                <input type="email" id="app-email" required placeholder="mehmet@sirketiniz.com"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
                             </div>
                         </div>
 
                         <!-- NDA Güvence Kutusu -->
-                        <div class="p-4 rounded-xl bg-emerald-50/70 border border-emerald-200 flex items-start gap-3 text-xs text-emerald-900">
+                        <div
+                            class="p-4 rounded-xl bg-emerald-50/70 border border-emerald-200 flex items-start gap-3 text-xs text-emerald-900">
                             <i data-lucide="lock" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
-                            <span><strong>Gizlilik & NDA Güvencesi:</strong> Paylaştığınız tüm şirket bilgileri ve tedarikçi teklifleri Thin Slice Digi gizlilik standartları kapsamında korunur; hiçbir yazılım firması veya üçüncü tarafla kesinlikle paylaşılmaz.</span>
+                            <span><strong>Gizlilik & NDA Güvencesi:</strong> Paylaştığınız tüm şirket bilgileri ve
+                                tedarikçi teklifleri Thin Slice Digi gizlilik standartları kapsamında korunur; hiçbir
+                                yazılım firması veya üçüncü tarafla kesinlikle paylaşılmaz.</span>
                         </div>
 
-                        <div id="step-3-error" class="hidden text-sm text-red-600 font-medium">Lütfen ad soyad, telefon ve kurumsal e-posta alanlarını eksiksiz doldurun.</div>
+                        <div id="step-3-error" class="hidden text-sm text-red-600 font-medium">Lütfen ad soyad, telefon
+                            ve kurumsal e-posta alanlarını eksiksiz doldurun.</div>
 
                         <div class="pt-2 flex items-center justify-between">
-                            <button type="button" onclick="goToStep(2)" class="text-sm font-semibold text-slate-500 hover:text-navy-900">
+                            <button type="button" onclick="goToStep(2)"
+                                class="text-sm font-semibold text-slate-500 hover:text-navy-900">
                                 ← Geri Dön
                             </button>
-                            <button type="button" onclick="completeAppointment()" class="inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-xl transition-all shadow-lg shadow-amber-600/25">
+                            <button type="button" onclick="completeAppointment()"
+                                class="inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm sm:text-base px-8 py-4 rounded-xl transition-all shadow-lg shadow-amber-600/25">
                                 <i data-lucide="check-circle-2" class="w-5 h-5"></i>
                                 <span>Ön Değerlendirme Randevusunu Onayla</span>
                             </button>
@@ -708,18 +870,24 @@
 
                     <!-- ADIM 4: TEŞEKKÜR & RANDEVU ONAY EKRANI -->
                     <div id="funnel-step-success" class="hidden text-center py-6 space-y-6">
-                        <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                        <div
+                            class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
                             <i data-lucide="check-circle" class="w-10 h-10"></i>
                         </div>
                         <div>
-                            <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase mb-2">Thin Slice Digi • Randevu Onaylandı</span>
-                            <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900">Teşekkürler, <span id="conf-name"></span>!</h3>
+                            <span
+                                class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase mb-2">Thin
+                                Slice Digi • Randevu Onaylandı</span>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900">Teşekkürler, <span
+                                    id="conf-name"></span>!</h3>
                             <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-xl mx-auto">
-                                30 dakikalık ücretsiz mimari ön değerlendirme talebiniz kaydedildi. Toplantı bağlantısı ve NDA özeti e-posta adresinize iletilecektir.
+                                30 dakikalık ücretsiz mimari ön değerlendirme talebiniz kaydedildi. Toplantı bağlantısı
+                                ve NDA özeti e-posta adresinize iletilecektir.
                             </p>
                         </div>
 
-                        <div class="max-w-lg mx-auto bg-slate-50 border border-slate-200 rounded-2xl p-6 text-left space-y-3 text-sm">
+                        <div
+                            class="max-w-lg mx-auto bg-slate-50 border border-slate-200 rounded-2xl p-6 text-left space-y-3 text-sm">
                             <div class="flex justify-between border-b border-slate-200 pb-2">
                                 <span class="text-slate-500">Şirket & Ölçek:</span>
                                 <span class="font-bold text-navy-900" id="conf-company"></span>
@@ -739,7 +907,8 @@
                         </div>
 
                         <div class="pt-2">
-                            <button type="button" onclick="openLeadModal(true)" class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs sm:text-sm px-6 py-3.5 rounded-xl transition-all shadow">
+                            <button type="button" onclick="openLeadModal(true)"
+                                class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs sm:text-sm px-6 py-3.5 rounded-xl transition-all shadow">
                                 <i data-lucide="download" class="w-4 h-4 text-amber-400"></i>
                                 <span>Görüşme Öncesi Hazırlık: 7 Kritik Teknik Kontrol Listesini İndir</span>
                             </button>
@@ -754,7 +923,8 @@
     <section class="py-16 sm:py-24 bg-white border-t border-slate-200">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12">
-                <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">Sıkça Sorulan Sorular</span>
+                <span class="text-amber-600 font-bold text-xs sm:text-sm uppercase tracking-widest">Sıkça Sorulan
+                    Sorular</span>
                 <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-2">
                     Karar Öncesi Aklınızdaki Kritik Sorular
                 </h2>
@@ -763,34 +933,57 @@
             <div class="space-y-4">
                 <!-- SSS 1 -->
                 <div class="border border-slate-200 rounded-2xl overflow-hidden">
-                    <button type="button" onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex items-center justify-between gap-4 transition-colors">
-                        <span class="font-bold text-navy-900 text-base">Yazılım firması zaten ücretsiz analiz yapıyor, Thin Slice Digi'ye neden denetim ücreti ödeyelim?</span>
-                        <i data-lucide="chevron-down" id="faq-icon-1" class="w-5 h-5 text-amber-600 shrink-0 transition-transform"></i>
+                    <button type="button" onclick="toggleFaq(1)"
+                        class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex items-center justify-between gap-4 transition-colors">
+                        <span class="font-bold text-navy-900 text-base">Yazılım firması zaten ücretsiz analiz yapıyor,
+                            Thin Slice Digi'ye neden denetim ücreti ödeyelim?</span>
+                        <i data-lucide="chevron-down" id="faq-icon-1"
+                            class="w-5 h-5 text-amber-600 shrink-0 transition-transform"></i>
                     </button>
-                    <div id="faq-content-1" class="px-6 py-5 bg-white text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200">
-                        İnşaat müteahhidinin yaptığı ücretsiz keşif kendi kullanacağı malzemeyi satmak içindir; sizin binanızın güvenliği ve bütçesi için bağımsız yapı denetim tutarsınız. Yazılım firması size lisans ve adam/gün satmak için analiz yapar; Thin Slice Digi ise hiçbir yazılım firmasının bayisi olmadan, onların teklifindeki gereksiz modülleri ve gizli maliyetleri budamak için çalışır.
+                    <div id="faq-content-1"
+                        class="px-6 py-5 bg-white text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200">
+                        İnşaat müteahhidinin yaptığı ücretsiz keşif kendi kullanacağı malzemeyi satmak içindir; sizin
+                        binanızın güvenliği ve bütçesi için bağımsız yapı denetim tutarsınız. Yazılım firması size
+                        lisans ve adam/gün satmak için analiz yapar; Thin Slice Digi ise hiçbir yazılım firmasının
+                        bayisi olmadan, onların teklifindeki gereksiz modülleri ve gizli maliyetleri budamak için
+                        çalışır.
                     </div>
                 </div>
 
                 <!-- SSS 2 -->
                 <div class="border border-slate-200 rounded-2xl overflow-hidden">
-                    <button type="button" onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex items-center justify-between gap-4 transition-colors">
-                        <span class="font-bold text-navy-900 text-base">Bizim kendi Bilgi İşlem (IT) sorumlumuz var, o ilgileniyor. Yine de ihtiyaç var mı?</span>
-                        <i data-lucide="chevron-down" id="faq-icon-2" class="w-5 h-5 text-amber-600 shrink-0 transition-transform"></i>
+                    <button type="button" onclick="toggleFaq(2)"
+                        class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex items-center justify-between gap-4 transition-colors">
+                        <span class="font-bold text-navy-900 text-base">Bizim kendi Bilgi İşlem (IT) sorumlumuz var, o
+                            ilgileniyor. Yine de ihtiyaç var mı?</span>
+                        <i data-lucide="chevron-down" id="faq-icon-2"
+                            class="w-5 h-5 text-amber-600 shrink-0 transition-transform"></i>
                     </button>
-                    <div id="faq-content-2" class="hidden px-6 py-5 bg-white text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200">
-                        Şirket içi IT sorumlularının görevi mevcut ağın, sunucuların, bilgisayarların ve günlük operasyonun kesintisiz çalışmasını sağlamaktır. Milyon liralık ERP sözleşmelerini, veri tabanı mimarisini, API entegrasyonlarını ve tedarikçi adam/gün eforlarını denetlemek 29 yıllık yazılım geliştirme ve sistem mimarisi uzmanlığı gerektirir. Thin Slice Digi IT ekibinizin rakibi değil, onlara rehberlik eden ve omuzlarındaki riski alan üst akıldır.
+                    <div id="faq-content-2"
+                        class="hidden px-6 py-5 bg-white text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200">
+                        Şirket içi IT sorumlularının görevi mevcut ağın, sunucuların, bilgisayarların ve günlük
+                        operasyonun kesintisiz çalışmasını sağlamaktır. Milyon liralık ERP sözleşmelerini, veri tabanı
+                        mimarisini, API entegrasyonlarını ve tedarikçi adam/gün eforlarını denetlemek 29 yıllık yazılım
+                        geliştirme ve sistem mimarisi uzmanlığı gerektirir. Thin Slice Digi IT ekibinizin rakibi değil,
+                        onlara rehberlik eden ve omuzlarındaki riski alan üst akıldır.
                     </div>
                 </div>
 
                 <!-- SSS 3 -->
                 <div class="border border-slate-200 rounded-2xl overflow-hidden">
-                    <button type="button" onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex items-center justify-between gap-4 transition-colors">
-                        <span class="font-bold text-navy-900 text-base">Şu an bütçemiz kısıtlı, danışmanlığa ek kaynak ayırmak istemiyoruz.</span>
-                        <i data-lucide="chevron-down" id="faq-icon-3" class="w-5 h-5 text-amber-600 shrink-0 transition-transform"></i>
+                    <button type="button" onclick="toggleFaq(3)"
+                        class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex items-center justify-between gap-4 transition-colors">
+                        <span class="font-bold text-navy-900 text-base">Şu an bütçemiz kısıtlı, danışmanlığa ek kaynak
+                            ayırmak istemiyoruz.</span>
+                        <i data-lucide="chevron-down" id="faq-icon-3"
+                            class="w-5 h-5 text-amber-600 shrink-0 transition-transform"></i>
                     </button>
-                    <div id="faq-content-3" class="hidden px-6 py-5 bg-white text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200">
-                        Tam da bütçeniz kısıtlı olduğu için bu denetimi yapmalıyız. Masanızdaki yazılım teklifinden ayıklayacağımız gereksiz modüller ve önleyeceğimiz yanlış mimari kararlar, 45.000 TL'lik lansman denetim bedelinin en az 5–10 katını doğrudan şirket kasanızda bırakacaktır. Üstelik en az %20 tasarruf tespit edemezsek kalan %50 ödemeyi talep etmiyoruz.
+                    <div id="faq-content-3"
+                        class="hidden px-6 py-5 bg-white text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200">
+                        Tam da bütçeniz kısıtlı olduğu için bu denetimi yapmalıyız. Masanızdaki yazılım teklifinden
+                        ayıklayacağımız gereksiz modüller ve önleyeceğimiz yanlış mimari kararlar, 45.000 TL'lik lansman
+                        denetim bedelinin en az 5–10 katını doğrudan şirket kasanızda bırakacaktır. Üstelik en az %20
+                        tasarruf tespit edemezsek kalan %50 ödemeyi talep etmiyoruz.
                     </div>
                 </div>
             </div>
@@ -799,7 +992,8 @@
 
     <!-- KURUMSAL FUNNEL FOOTER -->
     <footer class="bg-navy-950 text-slate-400 py-10 border-t border-slate-800">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-center sm:text-left">
+        <div
+            class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-center sm:text-left">
             <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
                 <span class="font-extrabold text-white">Thin Slice Digi © 2026</span>
                 <span>•</span>
@@ -814,7 +1008,8 @@
     </footer>
 
     <!-- LEAD MAGNET MODAL (7 KRİTİK TEKNİK KONTROL REHBERİ) -->
-    <div id="lead-modal" class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div id="lead-modal"
+        class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
         <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8">
             <!-- Modal Üst Bar -->
             <div class="bg-navy-900 px-6 py-4 flex items-center justify-between text-white no-print">
@@ -833,22 +1028,27 @@
                     ERP ve Özel Yazılım Sözleşmesi Öncesi 7 Kritik Teknik Kontrol
                 </h3>
                 <p class="text-sm text-slate-600 mb-6">
-                    Thin Slice Digi Baş Mimarı Nadir Aşcıoğlu tarafından hazırlanan kontrol listesini anında görüntülemek ve PDF olarak indirmek için bilgilerinizi girin.
+                    Thin Slice Digi Baş Mimarı Nadir Aşcıoğlu tarafından hazırlanan kontrol listesini anında
+                    görüntülemek ve PDF olarak indirmek için bilgilerinizi girin.
                 </p>
                 <form onsubmit="handleLeadSubmit(event, 'modal')" class="space-y-4">
                     <div>
                         <label class="block text-xs font-bold text-navy-900 mb-1">Adınız Soyadınız *</label>
-                        <input type="text" id="modal-name" required placeholder="Adınız Soyadınız" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
+                        <input type="text" id="modal-name" required placeholder="Adınız Soyadınız"
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-navy-900 mb-1">Şirket Adı *</label>
-                        <input type="text" id="modal-company" required placeholder="Şirketiniz" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
+                        <input type="text" id="modal-company" required placeholder="Şirketiniz"
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-navy-900 mb-1">Kurumsal E-posta Adresiniz *</label>
-                        <input type="email" id="modal-email" required placeholder="ornek@sirketiniz.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
+                        <input type="email" id="modal-email" required placeholder="ornek@sirketiniz.com"
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-500">
                     </div>
-                    <button type="submit" class="w-full bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm py-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2">
+                    <button type="submit"
+                        class="w-full bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm py-4 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2">
                         <span>7 Kritik Kontrol Listesini Hemen Aç</span>
                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
                     </button>
@@ -858,12 +1058,16 @@
             <!-- Modal Rehber Özet ve Yazdırılabilir/PDF Ekranı -->
             <div id="modal-guide-view" class="hidden p-6 sm:p-8 max-h-[80vh] overflow-y-auto">
                 <div id="printable-checklist" class="space-y-5">
-                    <div class="border-b-2 border-navy-900 pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div
+                        class="border-b-2 border-navy-900 pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                         <div>
-                            <span class="text-xs font-bold text-amber-600 uppercase">Thin Slice Digi • Bağımsız Teknoloji Denetimi</span>
-                            <h3 class="text-xl font-extrabold text-navy-900 mt-1">ERP & Özel Yazılım Sözleşmesi Öncesi 7 Kritik Teknik Kontrol</h3>
+                            <span class="text-xs font-bold text-amber-600 uppercase">Thin Slice Digi • Bağımsız
+                                Teknoloji Denetimi</span>
+                            <h3 class="text-xl font-extrabold text-navy-900 mt-1">ERP & Özel Yazılım Sözleşmesi Öncesi 7
+                                Kritik Teknik Kontrol</h3>
                         </div>
-                        <button onclick="window.print()" class="no-print inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl shrink-0">
+                        <button onclick="window.print()"
+                            class="no-print inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl shrink-0">
                             <i data-lucide="printer" class="w-4 h-4 text-amber-400"></i>
                             <span>PDF İndir / Yazdır</span>
                         </button>
@@ -872,37 +1076,56 @@
                     <div class="space-y-4 text-sm">
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
                             <div class="font-bold text-navy-900">1. Veri Esareti (Vendor Lock-In) ve Çıkış Hakkı</div>
-                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Sözleşmeyi feshedersek tüm ticari verilerimizi (cari, stok, fatura) standart formatta (SQL/CSV/API) ücretsiz ve eksiksiz teslim alabiliyor muyuz?"</p>
+                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Sözleşmeyi feshedersek tüm ticari
+                                verilerimizi (cari, stok, fatura) standart formatta (SQL/CSV/API) ücretsiz ve eksiksiz
+                                teslim alabiliyor muyuz?"</p>
                         </div>
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                            <div class="font-bold text-navy-900">2. Şişirilmiş Modüller ve "İleride Lazım Olur" Tuzağı</div>
-                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Teklifteki modüllerin hangileri ilk 90 gün içinde aktif kullanılacak? Kullanılmayacak modülleri fiyattan çıkarabiliyor muyuz?"</p>
+                            <div class="font-bold text-navy-900">2. Şişirilmiş Modüller ve "İleride Lazım Olur" Tuzağı
+                            </div>
+                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Teklifteki modüllerin hangileri ilk
+                                90 gün içinde aktif kullanılacak? Kullanılmayacak modülleri fiyattan çıkarabiliyor
+                                muyuz?"</p>
                         </div>
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
                             <div class="font-bold text-navy-900">3. Büyüme Cezası (Ölçeklenebilir Lisans Maliyeti)</div>
-                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Kullanıcı sayımız veya şubemiz 2 katına çıktığında yıllık bakım ve lisans bedeli hangi formülle artacak? Döviz tavanı var mı?"</p>
+                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Kullanıcı sayımız veya şubemiz 2
+                                katına çıktığında yıllık bakım ve lisans bedeli hangi formülle artacak? Döviz tavanı var
+                                mı?"</p>
                         </div>
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                            <div class="font-bold text-navy-900">4. Tek Seferde Dev Teslimat vs. İnce Dilim (Thin Slice)</div>
-                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Sistemi 10 ay sonra tek seferde mi teslim edeceksiniz, yoksa her 3–4 haftada bir çalışan somut bir modül mü devreye alacaksınız?"</p>
+                            <div class="font-bold text-navy-900">4. Tek Seferde Dev Teslimat vs. İnce Dilim (Thin Slice)
+                            </div>
+                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Sistemi 10 ay sonra tek seferde mi
+                                teslim edeceksiniz, yoksa her 3–4 haftada bir çalışan somut bir modül mü devreye
+                                alacaksınız?"</p>
                         </div>
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                            <div class="font-bold text-navy-900">5. Veri Aktarımı (Migration) ve Temizlik Sorumluluğu</div>
-                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Eski Excel ve programlardaki dağınık verilerimizin temizlenmesi ve yeni sisteme aktarılması teklife dahil mi?"</p>
+                            <div class="font-bold text-navy-900">5. Veri Aktarımı (Migration) ve Temizlik Sorumluluğu
+                            </div>
+                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Eski Excel ve programlardaki dağınık
+                                verilerimizin temizlenmesi ve yeni sisteme aktarılması teklife dahil mi?"</p>
                         </div>
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
                             <div class="font-bold text-navy-900">6. Entegrasyon ve Çift Yönlü Otomasyon</div>
-                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Sistem mevcut e-fatura, banka, e-ticaret ve saha araçlarımızla çift yönlü otomatik konuşacak mı, yoksa araya yine Excel mi girecek?"</p>
+                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Sistem mevcut e-fatura, banka,
+                                e-ticaret ve saha araçlarımızla çift yönlü otomatik konuşacak mı, yoksa araya yine Excel
+                                mi girecek?"</p>
                         </div>
                         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                            <div class="font-bold text-navy-900">7. Müdahale Süresi (SLA) ve Ek Geliştirme Birim Fiyatı</div>
-                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Kritik hatalarda maksimum müdahale süreniz (SLA) nedir ve sözleşme dışı taleplerin adam/saat ücreti sabitlenmiş midir?"</p>
+                            <div class="font-bold text-navy-900">7. Müdahale Süresi (SLA) ve Ek Geliştirme Birim Fiyatı
+                            </div>
+                            <p class="text-slate-600 mt-1"><strong>Sorun:</strong> "Kritik hatalarda maksimum müdahale
+                                süreniz (SLA) nedir ve sözleşme dışı taleplerin adam/saat ücreti sabitlenmiş midir?"</p>
                         </div>
                     </div>
 
-                    <div class="no-print pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-                        <span class="text-xs text-slate-500">Teklifinizi Thin Slice Digi ile birlikte incelemek ister misiniz?</span>
-                        <a href="#teshis-hunisi" onclick="closeLeadModal()" class="w-full sm:w-auto text-center bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs px-5 py-3 rounded-xl">
+                    <div
+                        class="no-print pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <span class="text-xs text-slate-500">Teklifinizi Thin Slice Digi ile birlikte incelemek ister
+                            misiniz?</span>
+                        <a href="#teshis-hunisi" onclick="closeLeadModal()"
+                            class="w-full sm:w-auto text-center bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs px-5 py-3 rounded-xl">
                             30 Dk Ücretsiz Ön Değerlendirme Al →
                         </a>
                     </div>
@@ -913,176 +1136,277 @@
 
     <!-- UYGULAMA JAVASCRIPT MANTIĞI -->
     <script>
-        // İkonları başlat
-        lucide.createIcons();
+    // İkonları başlat
+    lucide.createIcons();
 
-        // Randevu Hunisi (Appointment Funnel) Durum Yönetimi
-        const funnelState = {
-            company: '',
-            employees: '',
-            budget: '',
-            bottleneck: '',
-            date: '',
-            time: ''
-        };
+    const FORMSPREE_ENDPOINT = "https://formspree.io/f/xljnjqrv";
 
-        // Kısıtlılık (Scarcity) prensibine göre yalnızca önümüzdeki Salı ve Perşembe günlerini listele
-        function initDateSlots() {
-            const container = document.getElementById('date-slots');
-            const daysTr = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
-            const monthsTr = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
-            
-            let added = 0;
-            let current = new Date();
-            
-            while (added < 4) {
-                current.setDate(current.getDate() + 1);
-                const dayOfWeek = current.getDay();
-                // Sadece Salı (2) ve Perşembe (4) günleri
-                if (dayOfWeek === 2 || dayOfWeek === 4) {
-                    const label = `${current.getDate()} ${monthsTr[current.getMonth()]} ${daysTr[dayOfWeek]}`;
-                    const btn = document.createElement('button');
-                    btn.type = 'button';
-                    btn.className = 'date-btn w-full text-left py-3 px-4 rounded-xl border border-slate-300 text-sm font-semibold text-navy-900 hover:border-amber-500 transition-all flex items-center justify-between';
-                    btn.innerHTML = `<span>${label}</span><span class="text-xs text-slate-400">3 Slot</span>`;
-                    btn.onclick = function() { selectDate(label, btn); };
-                    container.appendChild(btn);
-                    added++;
-                }
+    // Randevu Hunisi (Appointment Funnel) Durum Yönetimi
+    const funnelState = {
+        company: '',
+        employees: '',
+        budget: '',
+        bottleneck: '',
+        date: '',
+        time: ''
+    };
+
+    // Kısıtlılık (Scarcity) prensibine göre yalnızca önümüzdeki Salı ve Perşembe günlerini listele
+    function initDateSlots() {
+        const container = document.getElementById('date-slots');
+        const daysTr = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+        const monthsTr = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+
+        let added = 0;
+        let current = new Date();
+
+        while (added < 4) {
+            current.setDate(current.getDate() + 1);
+            const dayOfWeek = current.getDay();
+            // Sadece Salı (2) ve Perşembe (4) günleri
+            if (dayOfWeek === 2 || dayOfWeek === 4) {
+                const label = `${current.getDate()} ${monthsTr[current.getMonth()]} ${daysTr[dayOfWeek]}`;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'date-btn w-full text-left py-3 px-4 rounded-xl border border-slate-300 text-sm font-semibold text-navy-900 hover:border-amber-500 transition-all flex items-center justify-between';
+                btn.innerHTML = `<span>${label}</span><span class="text-xs text-slate-400">3 Slot</span>`;
+                btn.onclick = function () { selectDate(label, btn); };
+                container.appendChild(btn);
+                added++;
             }
         }
-        initDateSlots();
+    }
+    initDateSlots();
 
-        function selectEmployees(val, el) {
-            funnelState.employees = val;
-            document.querySelectorAll('.emp-option').forEach(btn => {
-                btn.classList.remove('border-amber-600', 'bg-amber-50/60');
-                btn.classList.add('border-slate-200');
-            });
-            el.classList.remove('border-slate-200');
-            el.classList.add('border-amber-600', 'bg-amber-50/60');
-            document.getElementById('step-1-error').classList.add('hidden');
-        }
+    function selectEmployees(val, el) {
+        funnelState.employees = val;
+        document.querySelectorAll('.emp-option').forEach(btn => {
+            btn.classList.remove('border-amber-600', 'bg-amber-50/60');
+            btn.classList.add('border-slate-200');
+        });
+        el.classList.remove('border-slate-200');
+        el.classList.add('border-amber-600', 'bg-amber-50/60');
+        document.getElementById('step-1-error').classList.add('hidden');
+    }
 
-        function selectDate(val, el) {
-            funnelState.date = val;
-            document.querySelectorAll('.date-btn').forEach(btn => {
-                btn.classList.remove('border-amber-600', 'bg-amber-600', 'text-white');
-                btn.classList.add('border-slate-300', 'text-navy-900');
-            });
-            el.classList.remove('border-slate-300', 'text-navy-900');
-            el.classList.add('border-amber-600', 'bg-amber-600', 'text-white');
-            document.getElementById('step-2-error').classList.add('hidden');
-        }
+    function selectDate(val, el) {
+        funnelState.date = val;
+        document.querySelectorAll('.date-btn').forEach(btn => {
+            btn.classList.remove('border-amber-600', 'bg-amber-600', 'text-white');
+            btn.classList.add('border-slate-300', 'text-navy-900');
+        });
+        el.classList.remove('border-slate-300', 'text-navy-900');
+        el.classList.add('border-amber-600', 'bg-amber-600', 'text-white');
+        document.getElementById('step-2-error').classList.add('hidden');
+    }
 
-        function selectTime(val, el) {
-            funnelState.time = val;
-            document.querySelectorAll('.time-btn').forEach(btn => {
-                btn.classList.remove('border-amber-600', 'bg-amber-600', 'text-white');
-                btn.classList.add('border-slate-300', 'text-navy-900');
-            });
-            el.classList.remove('border-slate-300', 'text-navy-900');
-            el.classList.add('border-amber-600', 'bg-amber-600', 'text-white');
-            document.getElementById('step-2-error').classList.add('hidden');
-        }
+    function selectTime(val, el) {
+        funnelState.time = val;
+        document.querySelectorAll('.time-btn').forEach(btn => {
+            btn.classList.remove('border-amber-600', 'bg-amber-600', 'text-white');
+            btn.classList.add('border-slate-300', 'text-navy-900');
+        });
+        el.classList.remove('border-slate-300', 'text-navy-900');
+        el.classList.add('border-amber-600', 'bg-amber-600', 'text-white');
+        document.getElementById('step-2-error').classList.add('hidden');
+    }
 
-        function goToStep(step) {
-            if (step === 2) {
-                const company = document.getElementById('funnel-company-input').value.trim();
-                const budget = document.getElementById('funnel-budget').value;
-                const bottleneck = document.getElementById('funnel-bottleneck').value;
+    function goToStep(step) {
+        if (step === 2) {
+            const company = document.getElementById('funnel-company-input').value.trim();
+            const budget = document.getElementById('funnel-budget').value;
+            const bottleneck = document.getElementById('funnel-bottleneck').value;
 
-                if (!company || !funnelState.employees || !budget || !bottleneck) {
-                    document.getElementById('step-1-error').classList.remove('hidden');
-                    return;
-                }
-                document.getElementById('step-1-error').classList.add('hidden');
-                funnelState.company = company;
-                funnelState.budget = budget;
-                funnelState.bottleneck = bottleneck;
-            }
-
-            if (step === 3) {
-                if (!funnelState.date || !funnelState.time) {
-                    document.getElementById('step-2-error').classList.remove('hidden');
-                    return;
-                }
-                document.getElementById('step-2-error').classList.add('hidden');
-                document.getElementById('preview-datetime').textContent = `${funnelState.date} • Saat ${funnelState.time}`;
-            }
-
-            // Tüm adımları gizle, hedef adımı aç
-            [1, 2, 3].forEach(s => {
-                document.getElementById(`funnel-step-${s}`).classList.add('hidden');
-                const ind = document.getElementById(`step-indicator-${s}`);
-                const badge = ind.querySelector('span');
-                if (s <= step) {
-                    ind.classList.remove('text-slate-400');
-                    ind.classList.add('text-amber-400');
-                    badge.classList.remove('bg-slate-700', 'text-slate-300');
-                    badge.classList.add('bg-amber-600', 'text-white');
-                } else {
-                    ind.classList.add('text-slate-400');
-                    ind.classList.remove('text-amber-400');
-                    badge.classList.add('bg-slate-700', 'text-slate-300');
-                    badge.classList.remove('bg-amber-600', 'text-white');
-                }
-            });
-            document.getElementById(`funnel-step-${step}`).classList.remove('hidden');
-        }
-
-        function completeAppointment() {
-            const name = document.getElementById('app-name').value.trim();
-            const phone = document.getElementById('app-phone').value.trim();
-            const email = document.getElementById('app-email').value.trim();
-
-            if (!name || !phone || !email) {
-                document.getElementById('step-3-error').classList.remove('hidden');
+            if (!company || !funnelState.employees || !budget || !bottleneck) {
+                document.getElementById('step-1-error').classList.remove('hidden');
                 return;
             }
-            document.getElementById('step-3-error').classList.add('hidden');
-
-            // Onay ekranını doldur
-            document.getElementById('conf-name').textContent = name;
-            document.getElementById('conf-company').textContent = `${funnelState.company} (${funnelState.employees})`;
-            document.getElementById('conf-datetime').textContent = `${funnelState.date} — Saat ${funnelState.time}`;
-            document.getElementById('conf-budget').textContent = funnelState.budget;
-            document.getElementById('conf-bottleneck').textContent = funnelState.bottleneck;
-
-            document.getElementById('funnel-step-3').classList.add('hidden');
-            document.getElementById('funnel-step-success').classList.remove('hidden');
+            document.getElementById('step-1-error').classList.add('hidden');
+            funnelState.company = company;
+            funnelState.budget = budget;
+            funnelState.bottleneck = bottleneck;
         }
 
-        // Lead Magnet Modal Kontrolleri
-        function openLeadModal(showGuideDirectly = false) {
-            const modal = document.getElementById('lead-modal');
-            modal.classList.remove('hidden');
-            if (showGuideDirectly) {
+        if (step === 3) {
+            if (!funnelState.date || !funnelState.time) {
+                document.getElementById('step-2-error').classList.remove('hidden');
+                return;
+            }
+            document.getElementById('step-2-error').classList.add('hidden');
+            document.getElementById('preview-datetime').textContent = `${funnelState.date} • Saat ${funnelState.time}`;
+        }
+
+        // Tüm adımları gizle, hedef adımı aç
+        [1, 2, 3].forEach(s => {
+            document.getElementById(`funnel-step-${s}`).classList.add('hidden');
+            const ind = document.getElementById(`step-indicator-${s}`);
+            const badge = ind.querySelector('span');
+            if (s <= step) {
+                ind.classList.remove('text-slate-400');
+                ind.classList.add('text-amber-400');
+                badge.classList.remove('bg-slate-700', 'text-slate-300');
+                badge.classList.add('bg-amber-600', 'text-white');
+            } else {
+                ind.classList.add('text-slate-400');
+                ind.classList.remove('text-amber-400');
+                badge.classList.add('bg-slate-700', 'text-slate-300');
+                badge.classList.remove('bg-amber-600', 'text-white');
+            }
+        });
+        document.getElementById(`funnel-step-${step}`).classList.remove('hidden');
+    }
+
+    // 1. AKIŞ: 3 Adımlı Ön Değerlendirme Randevusu Gönderimi
+    async function completeAppointment() {
+        const name = document.getElementById('app-name').value.trim();
+        const phone = document.getElementById('app-phone').value.trim();
+        const email = document.getElementById('app-email').value.trim();
+
+        if (!name || !phone || !email) {
+            document.getElementById('step-3-error').classList.remove('hidden');
+            return;
+        }
+        document.getElementById('step-3-error').classList.add('hidden');
+
+        // Butonu geçici olarak kilitle
+        const step3El = document.getElementById('funnel-step-3');
+        const submitBtn = step3El.querySelector('button[onclick*="completeAppointment"]');
+        const originalText = submitBtn ? submitBtn.innerHTML : "";
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Randevu Kaydediliyor...";
+        }
+
+        // Formspree'ye gönderilecek temiz randevu paketi
+        const payload = {
+            _subject: `Yeni Ön Değerlendirme Randevusu: ${funnelState.company} (${name})`,
+            Form_Tipi: "30 Dk Ücretsiz Mimari Ön Değerlendirme Randevusu",
+            Ad_Soyad: name,
+            Telefon: phone,
+            Eposta: email,
+            Sirket: funnelState.company,
+            Calisan_Sayisi: funnelState.employees,
+            Planlanan_Butce: funnelState.budget,
+            En_Kritik_Darbogaz: funnelState.bottleneck,
+            Secilen_Tarih: funnelState.date,
+            Secilen_Saat: funnelState.time
+        };
+
+        try {
+            const response = await fetch(FORMSPREE_ENDPOINT, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify(payload)
+            });
+
+            if (response.ok) {
+                // Onay ekranını doldur ve aç
+                document.getElementById('conf-name').textContent = name;
+                document.getElementById('conf-company').textContent = `${funnelState.company} (${funnelState.employees})`;
+                document.getElementById('conf-datetime').textContent = `${funnelState.date} — Saat ${funnelState.time}`;
+                document.getElementById('conf-budget').textContent = funnelState.budget;
+                document.getElementById('conf-bottleneck').textContent = funnelState.bottleneck;
+
+                step3El.classList.add('hidden');
+                document.getElementById('funnel-step-success').classList.remove('hidden');
+            } else {
+                alert("Randevu gönderilirken bir hata oluştu. Lütfen tekrar deneyin.");
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalText;
+                }
+            }
+        } catch (error) {
+            alert("Bağlantı hatası oluştu. İnternet bağlantınızı kontrol edip tekrar deneyin.");
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+            }
+        }
+    }
+
+    // Lead Magnet Modal Kontrolleri
+    function openLeadModal(showGuideDirectly = false) {
+        const modal = document.getElementById('lead-modal');
+        modal.classList.remove('hidden');
+        if (showGuideDirectly) {
+            document.getElementById('modal-form-view').classList.add('hidden');
+            document.getElementById('modal-guide-view').classList.remove('hidden');
+        } else {
+            document.getElementById('modal-form-view').classList.remove('hidden');
+            document.getElementById('modal-guide-view').classList.add('hidden');
+        }
+        lucide.createIcons();
+    }
+
+    function closeLeadModal() {
+        document.getElementById('lead-modal').classList.add('hidden');
+    }
+
+    // 2. AKIŞ: 7 Kritik Kontrol Listesi (Lead Magnet) Form Gönderimi
+    async function handleLeadSubmit(e) {
+        e.preventDefault();
+
+        const form = e.target;
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const originalText = submitBtn ? submitBtn.innerHTML : "Rehberi Aç";
+
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Hazırlanıyor...";
+        }
+
+        const formData = new FormData(form);
+        const leadData = {
+            _subject: "Yeni Lead Magnet İndirmesi: 7 Kritik Teknik Kontrol Rehberi",
+            Form_Tipi: "7 Kritik Teknik Kontrol Listesi İndirme"
+        };
+
+        // Modal içindeki tüm inputları (Ad, E-posta, Şirket vb.) topla
+        form.querySelectorAll('input, select, textarea').forEach((el, idx) => {
+            const key = el.name || el.id || el.placeholder || `alan_${idx + 1}`;
+            if (el.value) leadData[key] = el.value.trim();
+        });
+
+        try {
+            const response = await fetch(FORMSPREE_ENDPOINT, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify(leadData)
+            });
+
+            if (response.ok) {
+                // Modal içindeki formu gizle ve 7 maddelik rehberi göster
                 document.getElementById('modal-form-view').classList.add('hidden');
                 document.getElementById('modal-guide-view').classList.remove('hidden');
+                lucide.createIcons();
             } else {
-                document.getElementById('modal-form-view').classList.remove('hidden');
-                document.getElementById('modal-guide-view').classList.add('hidden');
+                alert("Gönderim sırasında bir hata oluştu. Lütfen tekrar deneyin.");
             }
-            lucide.createIcons();
+        } catch (error) {
+            alert("Bağlantı hatası oluştu. Lütfen internet bağlantınızı kontrol edin.");
+        } finally {
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+            }
         }
+    }
 
-        function closeLeadModal() {
-            document.getElementById('lead-modal').classList.add('hidden');
-        }
-
-        function handleLeadSubmit(e, source) {
-            e.preventDefault();
-            openLeadModal(true);
-        }
-
-        // SSS Akordeon Kontrolü
-        function toggleFaq(id) {
-            const content = document.getElementById(`faq-content-${id}`);
-            const icon = document.getElementById(`faq-icon-${id}`);
-            content.classList.toggle('hidden');
-            icon.classList.toggle('rotate-180');
-        }
-    </script>
+    // SSS Akordeon Kontrolü
+    function toggleFaq(id) {
+        const content = document.getElementById(`faq-content-${id}`);
+        const icon = document.getElementById(`faq-icon-${id}`);
+        content.classList.toggle('hidden');
+        icon.classList.toggle('rotate-180');
+    }
+</script>
 </body>
+
 </html>
